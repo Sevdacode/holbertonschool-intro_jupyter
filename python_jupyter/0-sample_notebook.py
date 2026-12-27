@@ -8,3 +8,4 @@ Original file is located at
 """
 
 name = "Sevda Mukhtarova"
+print(name)
